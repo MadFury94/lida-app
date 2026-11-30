@@ -10,7 +10,7 @@ const HERO_BALL = 'https://res.cloudinary.com/dqwfjxn8g/image/upload/w_0.56/v178
 
 
 export default function Home() {
-  usePageTitle('Lida | Growth Strategy, Branding and Marketing Agency in Nigeria')
+  usePageTitle('Lida | Branding, Advertising & Marketing Agency in Nigeria')
   const { services, caseStudies } = useSiteContent()
   console.log('DEBUG: caseStudies in Home:', caseStudies)
   console.log('DEBUG: First case study image:', caseStudies[0]?.image)
@@ -70,7 +70,7 @@ export default function Home() {
               <h1 className="split-title">
                 Building Brands.<br />
                 <span style={{display: 'block', textAlign: 'right'}}>{brand.subTagline}</span>
-                Creating Demand.<br />Driving Growth.
+                Creating Impact.<br />Driving Business Growth.
               </h1>
               <div className="hero-button wow fadeInUp" data-wow-delay=".3s">
                 <Link className="theme-btn-main style-2 bg-white-style" to="/contact">
@@ -94,7 +94,7 @@ export default function Home() {
                 <div className="small-thumb"><img src="/assets/img/home-1/Lida Mascot-56.png" alt="" /></div>
               </div>
               <p className="text wow fadeInUp" data-wow-delay=".5s">
-                <b>{brand.name}</b> — We help businesses launch products, build recognisable brands, reach more customers and communicate with confidence through advertising, branding, media and digital solutions.
+                <b>{brand.name}</b> - We Build Brands, Create Campaigns and Help Businesses Win Customers.
               </p>
               <div className="sign wow fadeInUp" data-wow-delay=".7s">
                 <img src="/assets/img/home-1/sign.png" alt="" />
@@ -159,7 +159,7 @@ export default function Home() {
                       <img src="/assets/img/home-1/01.png" alt="" /> About us
                     </span>
                     <h2 className="wa_title_spilt_1">
-                      <span className="style-font">Helping Ambitious Businesses </span> and Leaders Grow with Clarity.
+                      Building Brands.<span className="style-font">Creating Impact.</span>Driving Business Growth.
                     </h2>
                   </div>
                   <p className="text wow fadeInUp" data-wow-delay=".3s">{brand.descriptionLong}</p>

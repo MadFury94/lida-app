@@ -11,8 +11,8 @@ export const brand = {
   subTagline: 'Strategy. Execution. Results.',
   // Footer description
   description: 'We Help You Earn Trust, Win Customers, and Grow.',
-  descriptionLong: 'Lida is a business growth partner in Nigeria. We work with ambitious businesses, founders and leaders to identify what is holding growth back, strengthen market positioning and build the trust needed to move forward.',
- descriptionLong2: 'Through strategy, branding, marketing, strategic communications and digital experiences, we bring together the right solutions for the challenge at hand. We do not begin with a standard service list; we begin by understanding the opportunity, the audience and the outcome that matters.',
+  descriptionLong: 'Lida is a full-service branding, advertising and marketing agency in Nigeria. We help businesses build distinctive brands, increase market visibility, attract customers and strengthen their reputation through creative and strategic solutions.',
+  descriptionLong2: 'From corporate identity, advertising campaigns and public relations to content production, website development and company profiles, we combine strategic thinking with exceptional creative execution to help businesses stand out, connect with their audiences and achieve their commercial objectives.',
   descriptionTag: 'Strategy First. Execution Always. Results That Matter.',
   location: 'Abuja, Nigeria',
   founded: '2020',
