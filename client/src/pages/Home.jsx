@@ -66,10 +66,11 @@ export default function Home() {
         <div className="row g-4 align-items-end">
           <div className="col-xl-8">
             <div className="hero-content">
-              <p className="split-title">YOUR GROWTH PARTNER</p>
+              <p className="split-title">MARKETING, BRANDING & COMMUNICATIONS</p>
               <h1 className="split-title">
-                We Help <span>{brand.subTagline}</span>
-                You Earn Trust, Win<br />Customers, and Grow.
+                Building Brands.<br />
+                <span style={{display: 'block', textAlign: 'right'}}>{brand.subTagline}</span>
+                Creating Demand.<br />Driving Growth.
               </h1>
               <div className="hero-button wow fadeInUp" data-wow-delay=".3s">
                 <Link className="theme-btn-main style-2 bg-white-style" to="/contact">
@@ -93,7 +94,7 @@ export default function Home() {
                 <div className="small-thumb"><img src="/assets/img/home-1/Lida Mascot-56.png" alt="" /></div>
               </div>
               <p className="text wow fadeInUp" data-wow-delay=".5s">
-                <b>{brand.name}</b> — {brand.description}
+                <b>{brand.name}</b> — We help businesses launch products, build recognisable brands, reach more customers and communicate with confidence through advertising, branding, media and digital solutions.
               </p>
               <div className="sign wow fadeInUp" data-wow-delay=".7s">
                 <img src="/assets/img/home-1/sign.png" alt="" />
