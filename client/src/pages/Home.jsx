@@ -68,9 +68,9 @@ export default function Home() {
             <div className="hero-content">
               <p className="split-title">MARKETING, BRANDING & COMMUNICATIONS</p>
               <h1 className="split-title">
-                Building Brands.<br />
+                Full-Service <br />
                 <span style={{display: 'block', textAlign: 'right'}}>{brand.subTagline}</span>
-                Creating Impact.<br />Driving Business Growth.
+                Creative Agency<br />in Nigeria
               </h1>
               <div className="hero-button wow fadeInUp" data-wow-delay=".3s">
                 <Link className="theme-btn-main style-2 bg-white-style" to="/contact">
