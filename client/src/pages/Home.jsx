@@ -68,10 +68,10 @@ export default function Home() {
             <div className="hero-content">
               <p className="split-title">MARKETING, BRANDING & COMMUNICATIONS</p>
               <h1 className="split-title">
-                Full-Service <br />
-                <span style={{display: 'block', textAlign: 'right'}}>{brand.subTagline}</span>
+                Full-Service<br />
                 Creative Agency<br />in Nigeria
               </h1>
+              <p className="wow fadeInUp" data-wow-delay=".2s" style={{fontFamily: '"Instrument Serif", serif', fontStyle: 'italic', color: 'var(--theme)', fontSize: '28px', marginTop: '24px', marginBottom: '30px', textAlign: 'right'}}>{brand.subTagline}</p>
               <div className="hero-button wow fadeInUp" data-wow-delay=".3s">
                 <Link className="theme-btn-main style-2 bg-white-style" to="/contact">
                   <span className="theme-btn-arrow-left"><i className="fa-solid fa-arrow-up-right"></i></span>
